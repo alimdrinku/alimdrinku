@@ -6,7 +6,7 @@ Passionate about ** Python,Java, C, Android, Linux, ** — building efficient, c
 -if youre new you may follow the new learners file ,
 -50 days of python 
 
-## 🌱 Currently Learning
+## 🌱 Currently Working on
 - **IoT Development** with **Raspberry Pi**  
 - Home Automation (Home Assistant, MQTT)  
 - Sensor Integration & Data Logging  
